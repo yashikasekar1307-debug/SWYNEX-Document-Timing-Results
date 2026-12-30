@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,output/simulation-evidence.png
+T02,Missing or empty input (undriven Z),X,X,PASS,output/simulation-evidence.png
+T03,Constraint violation (unknown X input),X,X,PASS,output/simulation-evidence.png

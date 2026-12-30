@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,task4-waveform-evidence.png
+T02,Missing or empty input (Z),X,X,PASS,task4-waveform-evidence.png
+T03,Constraint violation (X),X,X,PASS,task4-waveform-evidence.png
